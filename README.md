@@ -2,11 +2,10 @@
 
 Technology Enthusiast | Programmer | Digital Creator
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=00C9FF&center=true&vCenter=true&width=650&lines=Learning+%E2%80%A2+Building+%E2%80%A2+Exploring;Exploring+C+%26+C%2B%2B+Programming;Learning+MySQL+%26+Database+Management;Interested+in+Cybersecurity+%26+Technology" alt="Typing SVG"/><br/><a href="https://github.com/Sachinshandu">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=00C9FF&center=true&vCenter=true&width=650&lines=Learning+%E2%80%A2+Building+%E2%80%A2+Exploring;Exploring+C+%26+C%2B%2B+Programming;Learning+MySQL+%26+Database+Management;Interested+in+Cybersecurity+%26+Technology" /><br/><a href="https://github.com/Sachinshandu">
 <img src="https://img.shields.io/badge/GitHub-Sachinshandu-181717?style=for-the-badge&logo=github"/>
-</a>
-<a href="https://www.youtube.com/">
-<img src="https://img.shields.io/badge/YouTube-S4CH1N%20THERAPY-FF0000?style=for-the-badge&logo=youtube"/>
+</a><a href="https://youtube.com/@s4ch1ntherapy">
+<img src="https://img.shields.io/badge/YouTube-S4CH1N%20THERAPY-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/>
 </a></div>---
 
 👨‍💻 About Me
@@ -19,7 +18,7 @@ I enjoy learning how technology works, experimenting with programming languages 
 - 🗄️ Learning Database Management Systems and MySQL.
 - 🔐 Interested in Cybersecurity and Digital Safety.
 - 🌐 Exploring Web Development.
-- 🤖 Curious about Artificial Intelligence and emerging technologies.
+- 🤖 Curious about Artificial Intelligence.
 - 🎥 Creating educational technology content through S4CH1N THERAPY.
 - 📍 Himachal Pradesh, India.
 
@@ -39,7 +38,7 @@ Programming Languages
 <img src="https://skillicons.dev/icons?i=mysql" />
 </p>Core Concepts: DBMS | SQL | Database Fundamentals
 
-Areas of Interest
+Tools & Interests
 
 <p>
 <img src="https://skillicons.dev/icons?i=linux,git,github,vscode" />
@@ -78,16 +77,18 @@ Coming soon — building one project at a time!
 
 📊 GitHub Statistics
 
-<div align="center"><img height="170" src="https://github-readme-stats.vercel.app/api?username=Sachinshandu&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/><img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sachinshandu&layout=compact&theme=tokyonight&hide_border=true"/><br/><img width="75%" src="https://streak-stats.demolab.com?user=Sachinshandu&theme=tokyonight&hide_border=true"/></div>---
+<div align="center"><img height="170" src="https://github-readme-stats.vercel.app/api?username=Sachinshandu&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/><img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sachinshandu&layout=compact&theme=tokyonight&hide_border=true"/><br/><br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=Sachinshandu&theme=tokyonight&hide_border=true"/></div>---
 
 🌐 Connect With Me
 
 <div align="center"><a href="https://github.com/Sachinshandu">
 <img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github"/>
-</a><a href="https://www.youtube.com/">
+</a><a href="https://youtube.com/@s4ch1ntherapy">
 <img src="https://img.shields.io/badge/YouTube-S4CH1N%20THERAPY-FF0000?style=for-the-badge&logo=youtube"/>
-</a></div>---
+</a><br/><br/>
 
-<div align="center">💡 Keep Learning. Keep Building. Keep Exploring.
+💡 Keep Learning. Keep Building. Keep Exploring.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080808,50:123456,100:00C9FF&height=100&section=footer" width="100%"/></div>
+</div><img src="https://capsule-render.vercel.app/api?type=waving&color=0:080808,50:123456,100:00C9FF&height=100&section=footer" width="100%"/>
